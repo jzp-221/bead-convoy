@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-11-28T19:56:06.405Z",
-  "file": "/Users/jiazepin/Desktop/Qorder大赛/bead-convoy/dist/single.html",
-  "url": "https://bead-convoy-9uphxfun32f.qoder.zone/?qa=1",
+  "startedAt": "2026-11-30T21:22:53.048Z",
+  "file": "/Users/jiazepin/Desktop/Qorder大赛/mirror-bead-convoy/dist/single.html",
+  "url": "https://jzp-221.github.io/bead-convoy/dist/?qa=1",
   "method": "Fresh-profile headless Chrome on the public HTTPS URL, no cookies, trusted clicks, real engine hint play at 390x844, fresh campaign storage.",
   "runs": [
     {
@@ -70,7 +70,7 @@
       "groupImage": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-group.png",
       "play": {
         "moves": 24,
-        "seconds": 79.049,
+        "seconds": 79.097,
         "groupImage": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-group.png",
         "result": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-won.png",
         "sticker": {
@@ -79,9 +79,9 @@
           "stats": {
             "beads": 480,
             "moves": 24,
-            "elapsed": 77.39489999998031
+            "elapsed": 77.43629999998043
           },
-          "earnedAt": 1795895847490
+          "earnedAt": 1796073855036
         }
       },
       "rescue": {
@@ -165,5 +165,5 @@
     }
   ],
   "status": "LIVE_QA_PASS",
-  "finishedAt": "2026-11-28T19:57:33.547Z"
+  "finishedAt": "2026-11-30T21:24:22.214Z"
 }
