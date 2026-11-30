@@ -1,0 +1,96 @@
+{
+  "version": "C",
+  "branch": "concept/catshop-c",
+  "commit": "7d9b958c9d996c19d2fefab6fe664521d3bfe68f",
+  "features": [
+    "三关明信片选关与独立续玩",
+    "每关唯一贴纸、点击贴入画册、完成红章",
+    "960x1280原图PNG导出及原生分享/下载回退",
+    "默认关闭的轻音效、音量、轻震设置与手势解锁",
+    "11色车角色与等待/收满/堵塞表情、猫反应",
+    "旧B存档迁移与三关存档校验"
+  ],
+  "baselineAcceptance": {
+    "status": "accepted_by_user",
+    "date": "2026-11-04",
+    "artifactBytes": 260247,
+    "sha256": "9b59c989c0484a91610d03a70783b0ebc58b7d4e755b3b7909e613604c58af55",
+    "source": "猫掌柜-B0.1浏览器复验.md",
+    "performedBy": "User-provided Chrome headless/CDP review; not rerun by this turn",
+    "normal20s": {
+      "longTasksOver50ms": 0,
+      "fps": 59.88,
+      "dispatches": 14,
+      "rescues": 3,
+      "remaining": 1008
+    },
+    "cpu4x": {
+      "fps": 56.6,
+      "longTasks": 4,
+      "longestMs": 209,
+      "nonBlocking": true
+    },
+    "viewports": [
+      "390x844",
+      "320x568"
+    ],
+    "realDeadlockRescue": "5/5 lost -> explicit rescue(3) -> 2/5 playing",
+    "fileProtocol": "PASS per supplied review",
+    "fullUI": "PASS per supplied review"
+  },
+  "checks": {
+    "nodeTestsPassed": 115,
+    "nodeTestsFailed": 0,
+    "realLevelScenariosPassed": 18,
+    "automaticArrivalFlow": {
+      "environment": "Node VM executing actual shipped functions, not a browser",
+      "levelsWon": [
+        1,
+        2,
+        3
+      ],
+      "beadsAndArrivalsPerLevel": 1216,
+      "dispatches": [
+        104,
+        115,
+        111
+      ],
+      "finalParticles": 0,
+      "finalVisualSlots": 0,
+      "savedAndReloaded": true,
+      "automaticRescueCalls": 0,
+      "pullCalls": 0
+    },
+    "PNGCommands": {
+      "size": [
+        960,
+        1280
+      ],
+      "originalBeadsPerImage": 1216,
+      "originalGridColorsAndPositions": "PASS",
+      "realPNGEncoding": "NOT_BROWSER_TESTED"
+    },
+    "sound": "17 mocked WebAudio checks; subjective timbre not listened",
+    "frozenFiles": {
+      "dist/engine.js": "08ff87a7564e8f6bd386f3e8e192e54983ad42ce2f7b22ed87bd9c102b19755b",
+      "dist/levels.js": "aae7e8d9a326eea0e635963b556f7ea5691a5f963386d356fb4817aa831fa065",
+      "scripts/build-single.mjs": "53b811280a1c908144d0680447f233e775d7f3137a98454def97734550de33b6"
+    }
+  },
+  "build": {
+    "bytes": 236064,
+    "sha256": "f82460f82a68f09d9d6f0a02c1747d1568088cfb8bcc7c05cfdad0805a701fd7",
+    "outputEqualsDist": true,
+    "externalResources": 0,
+    "dependenciesAdded": 0
+  },
+  "preview": "http://127.0.0.1:4194/?v=catshop-c",
+  "pendingCVerification": [
+    "390/320 new postcard/album/settings visual and keyboard/touch review",
+    "actual PNG file decode/download and native image sharing",
+    "subjective sound balance and device audio unlock",
+    "C file:// migration and reload in a real browser",
+    "new C 20s performance and CPU4x observation"
+  ],
+  "evidenceBoundary": "B0.1 browser acceptance is user-provided and archived. C Node/canvas-command/audio-graph tests do not substitute for new browser/device verification."
+}

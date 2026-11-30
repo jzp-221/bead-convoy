@@ -1,0 +1,169 @@
+{
+  "startedAt": "2026-11-28T19:56:06.405Z",
+  "file": "/Users/jiazepin/Desktop/Qorder大赛/bead-convoy/dist/single.html",
+  "url": "https://bead-convoy-9uphxfun32f.qoder.zone/?qa=1",
+  "method": "Fresh-profile headless Chrome on the public HTTPS URL, no cookies, trusted clicks, real engine hint play at 390x844, fresh campaign storage.",
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "status": "PASS",
+      "levels": [
+        {
+          "index": 1,
+          "title": "第 01 幅 · 招财猫开张",
+          "total": 480,
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "scrollWidth": 390
+          },
+          "board": {
+            "left": 48,
+            "top": 121,
+            "right": 343,
+            "bottom": 471.3125,
+            "width": 295,
+            "height": 350.3125
+          },
+          "image": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-level1.png"
+        },
+        {
+          "index": 2,
+          "title": "第 02 幅 · 西瓜汽水",
+          "total": 480,
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "scrollWidth": 390
+          },
+          "board": {
+            "left": 48,
+            "top": 121,
+            "right": 343,
+            "bottom": 471.3125,
+            "width": 295,
+            "height": 350.3125
+          },
+          "image": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-level2.png"
+        },
+        {
+          "index": 3,
+          "title": "第 03 幅 · 星夜邮差",
+          "total": 480,
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "scrollWidth": 390
+          },
+          "board": {
+            "left": 48,
+            "top": 121,
+            "right": 343,
+            "bottom": 471.3125,
+            "width": 295,
+            "height": 350.3125
+          },
+          "image": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-level3.png"
+        }
+      ],
+      "groupImage": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-group.png",
+      "play": {
+        "moves": 24,
+        "seconds": 79.049,
+        "groupImage": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-group.png",
+        "result": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-won.png",
+        "sticker": {
+          "completed": true,
+          "pasted": false,
+          "stats": {
+            "beads": 480,
+            "moves": 24,
+            "elapsed": 77.39489999998031
+          },
+          "earnedAt": 1795895847490
+        }
+      },
+      "rescue": {
+        "before": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-lost.png",
+        "after": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-390-rescue.png"
+      },
+      "errors": [],
+      "external": [],
+      "profileRemoved": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "status": "PASS",
+      "levels": [
+        {
+          "index": 1,
+          "title": "第 01 幅 · 招财猫开张",
+          "total": 480,
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "scrollWidth": 320
+          },
+          "board": {
+            "left": 49,
+            "top": 81,
+            "right": 271,
+            "bottom": 344.625,
+            "width": 222,
+            "height": 263.625
+          },
+          "image": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-320-level1.png"
+        },
+        {
+          "index": 2,
+          "title": "第 02 幅 · 西瓜汽水",
+          "total": 480,
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "scrollWidth": 320
+          },
+          "board": {
+            "left": 49,
+            "top": 81,
+            "right": 271,
+            "bottom": 344.625,
+            "width": 222,
+            "height": 263.625
+          },
+          "image": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-320-level2.png"
+        },
+        {
+          "index": 3,
+          "title": "第 03 幅 · 星夜邮差",
+          "total": 480,
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "scrollWidth": 320
+          },
+          "board": {
+            "left": 49,
+            "top": 81,
+            "right": 271,
+            "bottom": 344.625,
+            "width": 222,
+            "height": 263.625
+          },
+          "image": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-320-level3.png"
+        }
+      ],
+      "rescue": {
+        "before": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-320-lost.png",
+        "after": "/Users/jiazepin/Desktop/Qorder大赛/outputs/competition-qa/live-320-rescue.png"
+      },
+      "errors": [],
+      "external": [],
+      "profileRemoved": true
+    }
+  ],
+  "status": "LIVE_QA_PASS",
+  "finishedAt": "2026-11-28T19:57:33.547Z"
+}

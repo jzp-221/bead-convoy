@@ -1,0 +1,13 @@
+{
+  "name": "bead-convoy",
+  "version": "1.0.0-f",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4192 --bind 127.0.0.1 --directory dist",
+    "test": "node --test engine.test.mjs manual-engine.test.mjs auto-collection.test.mjs auto-effects.test.mjs board-incremental.test.mjs queue-render.test.mjs particle-effects.test.mjs click-only.test.mjs campaign.test.mjs campaign-controller.test.mjs campaign-flow.test.mjs postcard-art.test.mjs sound.test.mjs walkable.test.mjs haptic.test.mjs row-order.test.mjs viewport-geometry.test.mjs entry-requests.test.mjs service-worker.test.mjs",
+    "build": "node scripts/build-single.mjs",
+    "verify": "npm test && node verify-levels.mjs && node verify-manual.mjs",
+    "verify:manual": "node verify-manual.mjs"
+  }
+}

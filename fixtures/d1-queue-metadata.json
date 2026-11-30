@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "f5608966dd44db1e8ba47ef7dba6b3b23f160a9e",
+  "scope": "Exact D/D.1 column-priority connected-gap generator metadata for saved-game validation only",
+  "levels": [
+    {
+      "level": 0,
+      "cars": 50,
+      "sha256": "fbafda06f96336ea263eb97bf4d6b10892a4947ebee192bc64d4bc18a68c88f6"
+    },
+    {
+      "level": 1,
+      "cars": 49,
+      "sha256": "f7d6fe26ee76ef3c64fce581a6ee41ed58607b8522e409284ddb6a53ef94c6d2"
+    },
+    {
+      "level": 2,
+      "cars": 50,
+      "sha256": "7c8065d7dd7dc995c871a290f52f42c72164127627a762124aa85a5d783f018d"
+    }
+  ]
+}

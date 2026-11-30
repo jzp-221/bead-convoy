@@ -1,0 +1,363 @@
+{
+  "version": "C.3",
+  "environment": "macOS installed Chrome headless, isolated temporary profile; no device measurements",
+  "userProvidedC2": {
+    "normal20s": {
+      "fps": 60.1,
+      "longTasks": 0
+    },
+    "cpu4x": {
+      "fps": 59.64
+    },
+    "provenance": "User-provided; paired measurements below use this harness"
+  },
+  "pending": [
+    "iPhone 20s and 10-minute physical-device QA",
+    "Android 20s and 10-minute physical-device QA",
+    "native OS image sharing",
+    "subjective sound and mute switch"
+  ],
+  "paired": [
+    {
+      "durationMs": 20015.899999928475,
+      "frames": 1195,
+      "fps": 59.65287422935881,
+      "p95FrameMs": 16.799999999999272,
+      "longTasks": 1,
+      "longestTaskMs": 73,
+      "tasks": [
+        {
+          "start": 4500.799999952316,
+          "duration": 73
+        }
+      ],
+      "clickAttempts": 20,
+      "rescues": 3,
+      "remaining": "还剩 1008 颗",
+      "parked": 2,
+      "boardUses": 0,
+      "boardCanvas": true,
+      "name": "c2-normal",
+      "cpuRate": 1,
+      "visibility": "visible",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "browser": "Installed Chrome, isolated headless profile; desktop rendering, not a phone",
+      "errors": []
+    },
+    {
+      "durationMs": 10007.399999976158,
+      "frames": 600,
+      "fps": 59.902396095843834,
+      "p95FrameMs": 16.700000000000728,
+      "longTasks": 0,
+      "longestTaskMs": 0,
+      "tasks": [],
+      "clickAttempts": 12,
+      "rescues": 0,
+      "remaining": "还剩 1178 颗",
+      "parked": 5,
+      "boardUses": 0,
+      "boardCanvas": true,
+      "name": "c2-cpu4x",
+      "cpuRate": 4,
+      "visibility": "visible",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "browser": "Installed Chrome, isolated headless profile; desktop rendering, not a phone",
+      "errors": []
+    },
+    {
+      "durationMs": 20009.2,
+      "frames": 1200,
+      "fps": 59.952697871404204,
+      "p95FrameMs": 16.700000000000728,
+      "longTasks": 0,
+      "longestTaskMs": 0,
+      "tasks": [],
+      "clickAttempts": 20,
+      "rescues": 3,
+      "remaining": "还剩 1008 颗",
+      "parked": 2,
+      "boardUses": 0,
+      "boardCanvas": true,
+      "name": "c3-normal",
+      "cpuRate": 1,
+      "visibility": "visible",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "browser": "Installed Chrome, isolated headless profile; desktop rendering, not a phone",
+      "errors": []
+    },
+    {
+      "durationMs": 10003.299999904633,
+      "frames": 598,
+      "fps": 59.702388095523816,
+      "p95FrameMs": 16.700000000000728,
+      "longTasks": 0,
+      "longestTaskMs": 0,
+      "tasks": [],
+      "clickAttempts": 12,
+      "rescues": 0,
+      "remaining": "还剩 1178 颗",
+      "parked": 5,
+      "boardUses": 0,
+      "boardCanvas": true,
+      "name": "c3-cpu4x",
+      "cpuRate": 4,
+      "visibility": "visible",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "browser": "Installed Chrome, isolated headless profile; desktop rendering, not a phone",
+      "errors": []
+    }
+  ],
+  "layouts": [
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "canvasWidth": 594,
+      "boardWidth": 297.1343994140625,
+      "uses": 0,
+      "targets": [
+        {
+          "label": "P1，空车位",
+          "width": 64.10183715820312,
+          "height": 73.44219970703125,
+          "left": 25.71439552307129,
+          "right": 89.81623268127441
+        },
+        {
+          "label": "P2，空车位",
+          "width": 64.10183715820312,
+          "height": 73.44219970703125,
+          "left": 94.30647277832031,
+          "right": 158.40830993652344
+        },
+        {
+          "label": "P3，空车位",
+          "width": 64.11744689941406,
+          "height": 73.4422607421875,
+          "left": 162.8985595703125,
+          "right": 227.01600646972656
+        },
+        {
+          "label": "P4，空车位",
+          "width": 64.10183715820312,
+          "height": 73.44219970703125,
+          "left": 231.50625610351562,
+          "right": 295.60809326171875
+        },
+        {
+          "label": "P5，空车位",
+          "width": 64.10183715820312,
+          "height": 73.44219970703125,
+          "left": 300.09832763671875,
+          "right": 364.2001647949219
+        },
+        {
+          "label": "第1车道，小黄，18颗，点击出车",
+          "width": 86.5807113647461,
+          "height": 79.1861572265625,
+          "left": 23.479124069213867,
+          "right": 110.05983543395996
+        },
+        {
+          "label": "第2车道，紫薯，28颗，点击出车",
+          "width": 86.58072662353516,
+          "height": 79.18621826171875,
+          "left": 108.97078704833984,
+          "right": 195.551513671875
+        },
+        {
+          "label": "第3车道，紫薯，28颗，点击出车",
+          "width": 86.58071899414062,
+          "height": 79.1861572265625,
+          "left": 194.46246337890625,
+          "right": 281.0431823730469
+        },
+        {
+          "label": "第4车道，紫薯，28颗，点击出车",
+          "width": 86.58071899414062,
+          "height": 79.1861572265625,
+          "left": 279.9541320800781,
+          "right": 366.53485107421875
+        }
+      ],
+      "errors": [],
+      "viewport": "390x844",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "canvasWidth": 447,
+      "boardWidth": 223.60626220703125,
+      "uses": 0,
+      "targets": [
+        {
+          "label": "P1，空车位",
+          "width": 52.36176300048828,
+          "height": 52.361785888671875,
+          "left": 49.293922424316406,
+          "right": 101.65568542480469
+        },
+        {
+          "label": "P2，空车位",
+          "width": 52.36175537109375,
+          "height": 52.36175537109375,
+          "left": 105.29255676269531,
+          "right": 157.65431213378906
+        },
+        {
+          "label": "P3，空车位",
+          "width": 52.36175537109375,
+          "height": 52.36175537109375,
+          "left": 161.29119873046875,
+          "right": 213.6529541015625
+        },
+        {
+          "label": "P4，空车位",
+          "width": 52.361785888671875,
+          "height": 52.361785888671875,
+          "left": 217.28982543945312,
+          "right": 269.651611328125
+        },
+        {
+          "label": "P5，空车位",
+          "width": 52.361785888671875,
+          "height": 52.36175537109375,
+          "left": 273.2884521484375,
+          "right": 325.6502380371094
+        },
+        {
+          "label": "第1车道，小黄，18颗，点击出车",
+          "width": 70.66336059570312,
+          "height": 48.97265625,
+          "left": 47.16459274291992,
+          "right": 117.82795333862305
+        },
+        {
+          "label": "第2车道，紫薯，28颗，点击出车",
+          "width": 70.66336822509766,
+          "height": 48.97265625,
+          "left": 117.15776824951172,
+          "right": 187.82113647460938
+        },
+        {
+          "label": "第3车道，紫薯，28颗，点击出车",
+          "width": 70.66336059570312,
+          "height": 48.97265625,
+          "left": 187.15093994140625,
+          "right": 257.8143005371094
+        },
+        {
+          "label": "第4车道，紫薯，28颗，点击出车",
+          "width": 70.66339111328125,
+          "height": 48.97265625,
+          "left": 257.14410400390625,
+          "right": 327.8074951171875
+        }
+      ],
+      "errors": [],
+      "viewport": "375x812",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "canvasWidth": 447,
+      "boardWidth": 223.60626220703125,
+      "uses": 0,
+      "targets": [
+        {
+          "label": "P1，空车位",
+          "width": 52.36176300048828,
+          "height": 52.361785888671875,
+          "left": 21.79392433166504,
+          "right": 74.15568733215332
+        },
+        {
+          "label": "P2，空车位",
+          "width": 52.36175537109375,
+          "height": 52.36175537109375,
+          "left": 77.79255676269531,
+          "right": 130.15431213378906
+        },
+        {
+          "label": "P3，空车位",
+          "width": 52.36175537109375,
+          "height": 52.36175537109375,
+          "left": 133.79119873046875,
+          "right": 186.1529541015625
+        },
+        {
+          "label": "P4，空车位",
+          "width": 52.36177062988281,
+          "height": 52.361785888671875,
+          "left": 189.78982543945312,
+          "right": 242.15159606933594
+        },
+        {
+          "label": "P5，空车位",
+          "width": 52.36177062988281,
+          "height": 52.36175537109375,
+          "left": 245.78846740722656,
+          "right": 298.1502380371094
+        },
+        {
+          "label": "第1车道，小黄，18颗，点击出车",
+          "width": 70.66336059570312,
+          "height": 48.97265625,
+          "left": 19.664592742919922,
+          "right": 90.32795333862305
+        },
+        {
+          "label": "第2车道，紫薯，28颗，点击出车",
+          "width": 70.66336822509766,
+          "height": 48.97265625,
+          "left": 89.65776824951172,
+          "right": 160.32113647460938
+        },
+        {
+          "label": "第3车道，紫薯，28颗，点击出车",
+          "width": 70.66336059570312,
+          "height": 48.97265625,
+          "left": 159.65093994140625,
+          "right": 230.31430053710938
+        },
+        {
+          "label": "第4车道，紫薯，28颗，点击出车",
+          "width": 70.66337585449219,
+          "height": 48.97265625,
+          "left": 229.6441192626953,
+          "right": 300.3074951171875
+        }
+      ],
+      "errors": [],
+      "viewport": "320x568",
+      "pass": true
+    }
+  ],
+  "firstCar": "PASS: dispatched through UI, beads collected, final car departed",
+  "postcards": [
+    "第01幅 · 太空猫已收 18/1216 颗",
+    "第02幅 · 星际快递新明信片",
+    "第03幅 · 莓好的一天新明信片"
+  ],
+  "beforeRescue": {
+    "status": "lost",
+    "slots": 5
+  },
+  "afterRescue": {
+    "status": "playing",
+    "slots": 2
+  },
+  "pwa": {
+    "scope": "http://127.0.0.1:4194/",
+    "caches": [
+      "catshop-offline-c3-v1"
+    ],
+    "manifest": true,
+    "nativeShareAPI": true,
+    "offlineReload": "PASS"
+  },
+  "desktopGate": true,
+  "status": "DESKTOP_PASS_DEVICE_PENDING"
+}
